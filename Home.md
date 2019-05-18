@@ -1,4 +1,4 @@
 # Usage guide
-* Install InventoryHUD
-* Enable esx_property support
-* Use vehicle trunk addon
+* [Install InventoryHUD](https://github.com/Trsak/esx_inventoryhud/wiki/Install-guide)
+* [Enable esx_property support](https://github.com/Trsak/esx_inventoryhud/wiki/Enable-esx_property-inventory-HUD)
+* [Use vehicle trunk addon](https://github.com/Trsak/esx_inventoryhud/wiki/Add-vehidle-trunk-addon)
