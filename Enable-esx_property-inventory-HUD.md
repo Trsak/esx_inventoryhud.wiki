@@ -25,7 +25,7 @@ elseif data.current.value == "property_inventory" then
 	OpenPropertyInventoryMenu(property, owner)
 ```
 
-And finally add this function:
+* And finally add this function:
 ```
 function OpenPropertyInventoryMenu(property, owner)
 	ESX.TriggerServerCallback(
