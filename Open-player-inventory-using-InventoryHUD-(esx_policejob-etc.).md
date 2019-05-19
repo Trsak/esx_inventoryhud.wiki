@@ -21,6 +21,6 @@ TriggerEvent("esx_inventoryhud:openPlayerInventory", targetPlayer, targetPlayerN
 1. Add this code:
 ```
 function OpenBodySearchMenu(player)
-	TriggerEvent("esx_inventoryhud:openPlayerInventory", player, GetPlayerName(player))
+	TriggerEvent("esx_inventoryhud:openPlayerInventory", GetPlayerServerId(player), GetPlayerName(player))
 end
 ```
