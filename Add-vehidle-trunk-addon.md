@@ -1,1 +1,1 @@
-Simply install resource [https://github.com/Trsak/esx_inventoryhud_trunk/tree/master](esx_inventoryhud_trunk).
+Simply install resource [https://github.com/Trsak/esx_inventoryhud_trunk](esx_inventoryhud_trunk).
